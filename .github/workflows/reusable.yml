@@ -1,0 +1,9 @@
+name: Reuable workflow
+on: workflow_call
+jobs:
+  greeting:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: greeting step
+        run: echo "welcome to reusable workflow"
+        
