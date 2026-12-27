@@ -1,0 +1,5 @@
+name: cal-reuasble worflow
+on: push
+jobs:
+  call-greeting:
+    uses: ./.github/workflow/reuable.yml
