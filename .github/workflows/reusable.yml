@@ -1,10 +1,16 @@
 name: Reuable workflow
 on:
   workflow_call: 
+    inputs:
+      name:
+        description: enter the name
+        required: true
+        type: string
+        
 jobs:
   greeting:
     runs-on: ubuntu-22.04
     steps:
       - name: greeting step
-        run: echo "welcome to reusable workflow"
+        run: echo "hi ${{inputs.name}}welcome to reusable workflow"
         
